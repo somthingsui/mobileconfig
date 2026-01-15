@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+    <key>PayloadType</key>
+    <string>Configuration</string>
+
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+
+    <key>PayloadIdentifier</key>
+    <string>com.retsu.dns.webclip</string>
+
+    <key>PayloadUUID</key>
+    <string>8E9A7B7A-3C1F-4B8E-9A10-RETSUDNS001</string>
+
+    <key>PayloadDisplayName</key>
+    <string>Retsu DNS Revoke Blocker</string>
+
+    <key>PayloadDescription</key>
+    <string>DNS revoke blocker + Web Clip</string>
+
+    <key>PayloadOrganization</key>
+    <string>Retsu</string>
+
+    <key>PayloadContent</key>
+    <array>
+
+        <!-- DNS -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.dnsSettings.managed</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.retsu.dns</string>
+            <key>PayloadUUID</key>
+            <string>DNS-RETSU-001</string>
+            <key>PayloadDisplayName</key>
+            <string>Retsu DNS Revoke Blocker</string>
+            <key>DNSSettings</key>
+            <dict>
+                <key>ServerAddresses</key>
+                <array>
+                    <string>1.1.1.1</string>
+                    <string>1.0.0.1</string>
+                </array>
+            </dict>
+        </dict>
+
+        <!-- WEB CLIP -->
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.webClip.managed</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.retsu.webclip</string>
+            <key>PayloadUUID</key>
+            <string>WEBCLIP-RETSU-001</string>
+            <key>Label</key>
+            <string>DearDraw</string>
+            <key>PayloadDisplayName</key>
+            <string>DearDraw</string>
+            <key>URL</key>
+            <string>https://deardraw.com/</string>
+            <key>IsRemovable</key>
+            <true/>
+            <key>FullScreen</key>
+            <true/>
+            <key>Precomposed</key>
+            <true/>
+        </dict>
+
+    </array>
+
+</dict>
+</plist>
